@@ -781,6 +781,23 @@ def test_wait_for_run_paused_times_out(fake_clock):
 def test_mybotbox_package_reexports_agent_types():
     import mybotbox
 
-    assert mybotbox.__version__ == "0.4.0"
     for name in ("Agent", "AgentRun", "AgentList", "Agents", "WorkflowRun", "QueuedExecutionResult"):
         assert hasattr(mybotbox, name), name
+
+
+def test_version_matches_the_packaged_version():
+    """``mybotbox.__version__`` is the version pip installs, in pyproject.toml and setup.py.
+
+    It had stayed at 0.4.0 after the package was released as 0.5.0, so a user
+    printing it (or a bug report quoting it) named the wrong release.
+    """
+    import re
+    from pathlib import Path
+
+    import mybotbox
+
+    root = Path(__file__).resolve().parent.parent
+    pyproject = re.search(r'^version\s*=\s*"([^"]+)"', (root / "pyproject.toml").read_text(), re.M)
+    setup_py = re.search(r'^\s*version\s*=\s*"([^"]+)"', (root / "setup.py").read_text(), re.M)
+    assert pyproject and setup_py
+    assert mybotbox.__version__ == pyproject.group(1) == setup_py.group(1)

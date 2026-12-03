@@ -14,7 +14,7 @@ import os
 import requests
 
 
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 from .copilot_models import (  # noqa: F401
     ACTIVE_COPILOT_MODELS,
     COPILOT_MODELS,
