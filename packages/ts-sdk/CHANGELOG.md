@@ -1,5 +1,11 @@
 # @yarlisai/studio-sdk
 
+## 0.6.5
+
+### Patch Changes
+
+- [#3987](https://github.com/YarlisAISolutions/mybotbox-platform/pull/3987) [`cc493bf`](https://github.com/YarlisAISolutions/mybotbox-platform/commit/cc493bfb785c2892a6797bc1e147cbc3fa2ed869) Thanks [@dependabot](https://github.com/apps/dependabot)! - Dependency refresh: minor and patch updates of runtime and development dependencies (openai, ioredis, jose, undici, the AWS SDK clients and others). No API changes.
+
 ## 0.6.4
 
 ### Patch Changes
