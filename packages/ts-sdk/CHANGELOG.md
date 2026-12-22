@@ -1,5 +1,11 @@
 # @yarlisai/studio-sdk
 
+## 0.6.6
+
+### Patch Changes
+
+- [#4117](https://github.com/YarlisAISolutions/mybotbox-platform/pull/4117) [`5bcd5c0`](https://github.com/YarlisAISolutions/mybotbox-platform/commit/5bcd5c0bfa83d6751fca14b50291924451fd4fc7) Thanks [@siri1410](https://github.com/siri1410)! - Republish `@yarlisai/*` packages with complete npm metadata (`repository`, `homepage`, `bugs`, `exports`/`types`, `files`, LICENSE) pointing at `YarlisAISolutions/mybotbox-platform`. Replace deprecated `@react-email/components` and `@opentelemetry/sdk-trace-base` with `react-email` and `@opentelemetry/sdk-trace`, drop unused deprecated `@types/*` stubs, and take safe patch/minor dependency updates.
+
 ## 0.6.5
 
 ### Patch Changes
