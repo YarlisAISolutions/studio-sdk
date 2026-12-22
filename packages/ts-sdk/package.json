@@ -22,7 +22,9 @@
     "test:watch": "vitest"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "keywords": [
     "ystudio",
